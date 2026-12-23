@@ -38,6 +38,14 @@ and a partner that now matches nothing in the drawer. Losing
 the left one also leaves the survivor pointing, forever, at
 the empty space beside it.
 
+## A note on the surviving sock
+
+Every pair that loses a member leaves behind a small daily
+reminder. The surviving right argyle now sits in the drawer
+as evidence, and the machine, if it is to be believed, is
+wearing its trophy somewhere inside the drum as a landlord
+wears a collected rent receipt: with quiet, total satisfaction.
+
 ## What the program does
 
 `main.py` writes the entry, exactly as quoted above, to
