@@ -33,9 +33,17 @@ def deliver_entry(path: Path = OUTPUT_PATH) -> Path:
     return path
 
 
+def line_count(text: str) -> int:
+    """Return how many lines the entry occupies, which must be one."""
+    return text.count("\n") + 1
+
+
 def main() -> None:
     written = deliver_entry()
-    print(f"wrote {written} ({count_entry_characters(ENTRY)} characters, one line)")
+    print(
+        f"wrote {written} ({count_entry_characters(ENTRY)} characters, "
+        f"{line_count(ENTRY)} line)"
+    )
 
 
 if __name__ == "__main__":
